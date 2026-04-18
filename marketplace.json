@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bug-hunt-skill",
+  "description": "Standalone bug-hunt skill for Claude Code — exhaustive bug analysis without the automatic hook.",
+  "owner": {
+    "name": "Fernando Carvalho",
+    "email": "contato@fercarvalho.com"
+  },
+  "plugins": [
+    {
+      "name": "bug-hunt",
+      "description": "Exhaustive bug hunting with parallel specialized agents, mandatory tracking via TodoWrite, and plan-mode approval before any fix.",
+      "author": {
+        "name": "Fernando Carvalho",
+        "email": "contato@fercarvalho.com"
+      },
+      "source": "./plugins/bug-hunt",
+      "category": "development"
+    }
+  ]
+}
